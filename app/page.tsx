@@ -391,7 +391,7 @@ function Landing({ onValidate, onSamiView }: { onValidate: () => void; onSamiVie
           className="h-9 w-auto sm:h-11"
         />
         <button type="button" onClick={onSamiView} className="btn-outline">
-          Sami &amp; Fouad&rsquo;s View
+          Sami&rsquo;s View
         </button>
       </header>
 
@@ -1060,7 +1060,7 @@ function Scorecard({
           </button>
           <button type="button" onClick={onRadar} className="btn-primary justify-center text-base sm:text-lg">
             <RocketIcon />
-            {origin === "radar" ? "Back to Executive Radar" : "View in Executive Radar (Sami & Fouad\u2019s View)"}
+            {origin === "radar" ? "Back to Executive Radar" : "View in Executive Radar (Sami\u2019s View)"}
             <ArrowRight />
           </button>
 
@@ -1242,7 +1242,7 @@ function Radar({
         <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
           <div className="min-w-0">
             <h1 className="text-balance text-3xl font-semibold leading-[1.1] tracking-[-0.03em] sm:text-5xl">
-              Welcome Eng. Sami &amp; Fouad &mdash; CamelLab AI Venture Radar
+              Welcome Eng. Sami &mdash; CamelLab AI Venture Radar
             </h1>
             <p className="mt-3 text-base text-charcoal/65 sm:text-xl">
               Real-time executive screening dashboard for Saudi startup pitches.
